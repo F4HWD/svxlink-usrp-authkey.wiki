@@ -15,11 +15,11 @@
 
 ## Launch compilation
 
-`git clone https://github.com/F4HWD/svxlink-v1.git`
+`git clone https://github.com/F4HWD/svxlink-usrp-authkey.git`
 
-`mkdir svxlink-v1/build`
+`mkdir svxlink-usrp-authkey/build`
 
-`cd svxlink-v1/build`
+`cd svxlink-usrp-authkey/build`
 
 `cmake -DUSE_QT=OFF -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var -DWITH_SYSTEMD=ON ..`
 
