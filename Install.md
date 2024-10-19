@@ -24,13 +24,13 @@ sudo useradd -rG audio,plugdev,gpio,dialout svxlink
 ```git clone https://github.com/F4HWD/svxlink-usrp-authkey.git
 mkdir svxlink-usrp-authkey/build
 cd svxlink-usrp-authkey/build
-cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var -DWITH_SYSTEMD=ON -DCPACK_GENERATOR=DEB ..
+cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var -DCPACK_GENERATOR=DEB ..
 ```
 
 > if you want USRP with SVXLink
 
 ```
-cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var -DWITH_SYSTEMD=ON -DWITH_CONTRIB_USRP_LOGIC=ON -DCPACK_GENERATOR=DEB ..
+cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var -DWITH_CONTRIB_USRP_LOGIC=ON -DCPACK_GENERATOR=DEB ..
 ```
 
 ```
