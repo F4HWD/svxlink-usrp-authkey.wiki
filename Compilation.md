@@ -35,12 +35,13 @@ cmake -DCPACK_GENERATOR=DEB ..
 You can add another options if you want :
 
 * **-DWITH_CONTRIB_USRP_LOGIC=ON >** Install USRP Logic, mandatory for linking with digital modes
-* **-WITH_RI49=ON >** Add support for the French Network RI49 ([https://49.f4ipa.fr](https://49.f4ipa.fr))
-* **-WITH_DMR_GW=ON >** Add support for DMR linking with USRP
-* **-WITH_C4FM_GW=ON >** Add support for Yaesu C4FM linking with USRP
-* **-WITH_DSTAR_GW=ON >** Add support for D-Star linking with USRP
-* **-WITH_ASL_GW=ON >** Add support for AllStarLink linking with USRP
-* **-WITH_EL_GW=ON >** Add support for EchoLink linking
+* **-DWITH_RI49=ON >** Add support for the French Network RI49 ([https://49.f4ipa.fr](https://49.f4ipa.fr))
+* **-DWITH_DMR_GW=ON >** Add support for DMR linking with USRP
+* **-DWITH_C4FM_GW=ON >** Add support for Yaesu C4FM linking with USRP
+* **-DWITH_DSTAR_GW=ON >** Add support for D-Star linking with USRP
+* **-DWITH_ASL_GW=ON >** Add support for AllStarLink linking with USRP
+* **-DWITH_EL_GW=ON >** Add support for EchoLink linking
+* **-DWITH_LANG_FR=ON > ** Ajoute la langue française :fr: 
 
 ## Install :package: 
 You have 2 options :
