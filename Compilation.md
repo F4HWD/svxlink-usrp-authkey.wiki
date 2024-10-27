@@ -21,7 +21,8 @@ sudo useradd -rG audio,plugdev,gpio,dialout svxlink
 
 ## Setup :wrench: 
 
-```git clone https://github.com/F4HWD/svxlink-usrp-authkey.git
+```
+git clone https://github.com/F4HWD/svxlink-usrp-authkey.git
 mkdir svxlink-usrp-authkey/build
 cd svxlink-usrp-authkey/build
 ```
@@ -41,7 +42,6 @@ You can add another options if you want :
 * **-DWITH_DSTAR_GW=ON >** Add support for D-Star linking with USRP
 * **-DWITH_ASL_GW=ON >** Add support for AllStarLink linking with USRP
 * **-DWITH_EL_GW=ON >** Add support for EchoLink linking
-* **-DWITH_LANG_FR=ON >** Ajoute la langue française :fr: 
 
 ## Install :package: 
 You have 2 options :
