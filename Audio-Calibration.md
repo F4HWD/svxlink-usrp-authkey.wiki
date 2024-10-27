@@ -1,0 +1,1 @@
+It's important to have a good audio. You will find some advices to achieve your goal. Please note that recommended settings are not always true. Each soundcard is different. You will be close to the good values, but it is highly recommended to do the full calibration yourself.
