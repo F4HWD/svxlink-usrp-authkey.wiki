@@ -54,3 +54,51 @@ PREAMP=1.02
 MASTER_GAIN=0.50
 ```
  
+# SHARI
+This is an interface with a CM108 sound card (known to be compatible with AllStarLink) and a SA818 radio. Since I don't have the SR110U radio (SA818 is better), I will not cover this chip here. There is a genuine version in the US, and a copy on chinese market. The main difference is the absence of radio filtering on the chinese model. You will have to buy a 433 MHz filter to stay within legal values ​​of spurious emissions. The interface can be used natively on Raspberry Pi 3 (2 USB ports) and on any device with a USB extension cable.
+
+<img src="https://kits4hams.com/wp-content/uploads/2022/10/SHARI-Pi3U-36-1080x1785-1-768x1269.jpg" width=150>
+
+## Recommended SA818 settings : 
+```
+Channel Spacing: 1
+Tx Frequency: 430.9750 
+Rx Frequency: 430.9750 
+Tx CTCSS code: 0018
+Rx CTCSS code: 0018
+Squelch Value: 4
+Volume Value: 6
+PreEmphasis Enabled: y 
+High Pass Enabled: n 
+Low Pass Enabled: n
+```
+
+The best bandwidth is 25 kHz. You can choose a CTCSS or a DCS code. All values will work well. I choose a 123 Hz in my example.
+It's better to enable PreEmphasis on the SA818 as the SVXLink one is a bit worse in terms of quality.
+
+## Alsamixer settings
+
+
+[F3] Tx
+```
+Speaker = 32
+Mic = 0 (MM)
+Auto Gain Control = MM
+```
+
+[F4] Rx
+```
+Capture = 57
+```
+
+## svxlink.conf
+
+[Rx1]
+```
+PREAMP=0.01
+```
+
+[Tx1]
+```
+MASTER_GAIN=0.48
+```
