@@ -28,8 +28,8 @@ sudo useradd -rG audio,plugdev,gpio,dialout svxlink
 
 ```
 git clone https://github.com/F4HWD/svxlink-usrp-authkey.git
-mkdir svxlink-usrp-authkey/build
-cd svxlink-usrp-authkey/build
+mkdir svxlink-usrp-authkey/src/build
+cd svxlink-usrp-authkey/src/build
 ```
 
 Basic CMake Build :
