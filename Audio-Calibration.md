@@ -8,7 +8,7 @@ This is an Orange Pi Zero with integrated soundcard and an Delta interface by F5
 
 ## Recommended SA818 settings : 
 ```
-Channel Spacing: 0
+Channel Spacing: 0 (Narrow)
 Tx Frequency: 430.9750 
 Rx Frequency: 430.9750 
 Tx CTCSS code: 0000 
@@ -61,7 +61,7 @@ This is an interface with a CM108 sound card (known to be compatible with AllSta
 
 ## Recommended SA818 settings : 
 ```
-Channel Spacing: 1
+Channel Spacing: 1 (Wide)
 Tx Frequency: 430.9750 
 Rx Frequency: 430.9750 
 Tx CTCSS code: 0018
@@ -101,4 +101,57 @@ PREAMP=0.01
 [Tx1]
 ```
 MASTER_GAIN=0.48
+```
+
+# WebSDR Bordeaux Hotspot
+This is an Orange Pi Zero with integrated soundcard and a SA818. The hotspot is very similar to the Spotnik Delta, but with a better filtering, an integrated antenna, and the possibility to customize the shell.
+
+![WebSDR Bordeaux Hotspot](https://f6zcf.websdrbordeaux.fr/static/hotspot1.jpg)
+
+## Recommended SA818 settings : 
+```
+Channel Spacing: 1 (Wide)
+Tx Frequency: 430.9750 
+Rx Frequency: 430.9750 
+Tx CTCSS code: 0018
+Rx CTCSS code: 0018
+Squelch Value: 4 
+Volume Value: 8
+PreEmphasis Enabled: y 
+High Pass Enabled: n 
+Low Pass Enabled: n
+```
+
+The best bandwidth is 25 kHz. You can choose a CTCSS or a DCS code. All values will work well. I choose a 123 Hz in my example.
+It's better to enable PreEmphasis on the SA818 as the SVXLink one is a bit worse in terms of quality.
+
+## Alsamixer settings
+
+
+[F3] Tx
+```
+LineOut = 67
+LineOut = Mono Diff
+DAC = 48
+The others settings = 0 or MM
+```
+
+[F4] Rx
+```
+Mic1 = G D CAPTURE (enable it with SpaceBar)
+Mic1 Boost = 0
+ADC Gain = 29
+The others settings = 0 or Disabled
+```
+
+## svxlink.conf
+
+[Rx1]
+```
+PREAMP=0.80
+```
+
+[Tx1]
+```
+MASTER_GAIN=0.60
 ```
