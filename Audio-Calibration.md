@@ -3,7 +3,7 @@ It's important to have a good audio. You will find some advices to achieve your 
 # SPOTNIK DELTA
 This is an Orange Pi Zero with integrated soundcard and an Delta interface by F5NLG, which have a SA818.
 
-![Spotnik Delta](https://boutique.spotnik.org/prestashop/24-home_default/spotnik-hot-spot-.jpg)
+![Spotnik Delta](https://boutique.spotnik.org/img/p/2/4/24-home_default.jpg)
 
 
 ## Recommended SA818 settings : 
